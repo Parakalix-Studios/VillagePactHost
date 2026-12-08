@@ -4,12 +4,12 @@ Village Pact Host includes or is built with the software listed below. Each part
 license texts follow the list.
 
 1. UE4SS (RE-UE4SS), https://github.com/UE4SS-RE/RE-UE4SS
-   Files: dwmapi.dll, ue4ss\UE4SS.dll, ue4ss\LICENSE, and the Keybinds, ConsoleEnablerMod and shared folders in
-   ue4ss\Mods. The official release v3.0.1-1164-g5e627997, unchanged. UE4SS.dll contains further libraries under their own
-   licenses; see the UE4SS project. License: MIT.
+   Files: dwmapi.dll, UE4SS.dll and its LICENSE, plus Keybinds, ConsoleEnablerMod and the shared UEHelpers script.
+   The tested Preview loader reports v3.0.1 Beta #0 (5e627997).
+   See the UE4SS project for the libraries it includes and their licenses. License: MIT.
 2. HearthServer, https://github.com/humangenome/HearthServer
    The search patterns in ue4ss\UE4SS_Signatures were first published by HearthServer. License: MIT.
-3. Compiled into ue4ss\Mods\BWCoopNative\dlls\main.dll:
+3. Compiled into ue4ss\Mods\VillagePactNative\dlls\main.dll:
    - PolyHook 2, https://github.com/stevemk14ebr/PolyHook_2_0 (MIT)
    - Zydis and Zycore, https://github.com/zyantific/zydis (MIT)
    - AsmJit, https://github.com/asmjit/asmjit (zlib)
