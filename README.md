@@ -6,21 +6,22 @@ All Steam players use **Village Pact: Bellwright Co-op** from Steam Workshop. On
 
 ## Choose your download
 
-Use the [Village Pact release page](https://github.com/Parakalix-Studios/VillagePactHost/releases/latest) to match the host package to your Bellwright build.
+Use the [latest Village Pact Host release](https://github.com/Parakalix-Studios/VillagePactHost/releases/latest) to find the signed updater and match the host package to your Bellwright build.
 
-| Hosting mode | Download |
+| Hosting mode | What to use |
 | --- | --- |
-| Start co-op from inside the Windows game | Windows co-op host ZIP |
-| Run the Windows Dedicated Server app | Windows dedicated host ZIP |
-| Join a world as a Steam guest | Workshop client |
+| Start co-op from inside the Windows game | Windows Host Updater and Village Pact on Steam Workshop |
+| Run the Windows Dedicated Server app | Windows Host Updater to install both dedicated packages |
+| Join a world as a Steam guest | [Village Pact on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3819265508) |
 
 ## Install
 
-1. Stop Bellwright. Save a copy of the world and back up any existing `dwmapi.dll`, UE4SS folder, and server configuration.
-2. Extract the host ZIP separately. The README inside it lists the supported executable and its SHA-256.
-3. Copy the contents of the ZIP's `files` directory into the matching installation's `Bellwright\Binaries\Win64` directory.
-4. On a co-op host, enable Village Pact in the Mods menu. On a dedicated server, enable the same Village Pact client in the server mod list and select Steam platform mode.
-5. Start with a new world or a copy of the intended world. Open Villages after joining and check that it shows the expected settlements and owners.
+1. Stop Bellwright or the dedicated server. Back up the world and Village Pact settings.
+2. Open the signed Windows Host Updater and choose the game or dedicated server installation. If you have updater 0.1.2, use **Check for updater updates** to get 0.1.3 and reopen it. With 0.1.0 or 0.1.1, download the signed updater from the latest release once and open it directly.
+3. Choose **Check host files**, then **Install previewed update**. For dedicated servers, 0.1.3 verifies and installs both the Host files and server content. For co-op, enable Village Pact through Steam Workshop and Bellwright's Mods menu.
+4. After verification, start the game or dedicated server. Run the dedicated server in Steam mode. Join and open Villages to confirm that it shows the expected settlements and owners.
+
+For a manual install, follow the matching Host ZIP's README. On a dedicated server, also download the matching dedicated server content ZIP and merge its `Bellwright` folder into the installation root. The content belongs under `Bellwright/Content/Mods/VillagePactClient`.
 
 For a Windows dedicated administrator, set `VILLAGE_PACT_ADMIN_STEAM_ID` in the server process's launch environment and restart. Use the administrator's SteamID64. The server verifies the account before granting administrator access.
 
@@ -34,6 +35,6 @@ For a Windows dedicated administrator, set `VILLAGE_PACT_ADMIN_STEAM_ID` in the 
 
 **Does it support console crossplay?** For this release, play on Steam with the Village Pact Workshop client.
 
-**How do I roll back?** Stop Bellwright. Move the new loader and UE4SS directory into an archive, then restore your backup, including the matching save and mod settings.
+**How do I roll back?** Stop Bellwright, then choose **Restore last backup** in the updater. It restores both sets of dedicated files when the update installed both packages. If you installed the ZIPs manually, restore the Host files, the dedicated server content if applicable, and the matching save and mod settings from your backup.
 
 Village Pact is a fan-made mod. See [LICENSE.txt](LICENSE.txt) and [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
